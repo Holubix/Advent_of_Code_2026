@@ -1,0 +1,9 @@
+# Local Python environment
+.venv/
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local secrets, if this project ever needs them
+.env
